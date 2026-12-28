@@ -1,6 +1,6 @@
 # portfolio-site-2.0
 
-Majuth's Current Portfolio site hosted at www.majuth.com
+Majuth's old Portfolio site hosted at www.majuth.com
 
 ## To run locally
 
